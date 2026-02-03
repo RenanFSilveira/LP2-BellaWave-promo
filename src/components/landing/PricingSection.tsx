@@ -183,40 +183,44 @@ const PricingSection = ({
 
         {/* Grid de Preços */}
         <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto items-start">
+          
+          {/* 1 UNIDADE - R$ 149,00 */}
           <PricingCard
             title="Experimentar"
             subtitle="Tratamento 30 Dias"
             units={1}
-            originalPrice="R$249,00"
-            installmentPrice="19,97"
-            cashPrice="R$197,97"
+            originalPrice="R$219,00"
+            installmentPrice="14,97"
+            cashPrice="R$149,00"
             checkoutUrl="https://checkout.payt.com.br/bbde6bc094cd7ba8d4f91865337c41a0"
-            dailyPrice="R$ 6,59"
+            dailyPrice="R$ 4,96"
           />
           
+          {/* 2 UNIDADES - R$ 269,00 */}
           <PricingCard
             title="Recomendado"
             subtitle="Tratamento 60 Dias"
             units={2}
-            originalPrice="R$395,94"
-            installmentPrice="29,97"
-            cashPrice="R$299,00"
+            originalPrice="R$438,00"
+            installmentPrice="27,01"
+            cashPrice="R$269,00"
             checkoutUrl="https://checkout.payt.com.br/646d445332ba2247897127ad51477843"
             featured={true}
-            savings="R$96,94"
-            dailyPrice="R$ 4,98"
+            savings="R$169,00"
+            dailyPrice="R$ 4,48"
           />
           
+          {/* 3 UNIDADES - R$ 359,00 */}
           <PricingCard
             title="Completo"
             subtitle="Tratamento 90 Dias"
             units={3}
-            originalPrice="R$597,00"
-            installmentPrice="39,97"
-            cashPrice="R$399,00"
+            originalPrice="R$657,00"
+            installmentPrice="36,05"
+            cashPrice="R$359,00"
             checkoutUrl="https://checkout.payt.com.br/09fe5887fc4fe16467e9707b5d7ef0a7"
-            savings="R$198,00"
-            dailyPrice="R$ 4,43"
+            savings="R$298,00"
+            dailyPrice="R$ 3,98"
           />
         </div>
 
