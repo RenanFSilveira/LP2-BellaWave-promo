@@ -192,7 +192,7 @@ const PricingSection = ({
             originalPrice="R$219,00"
             installmentPrice="14,97"
             cashPrice="R$149,00"
-            checkoutUrl="https://checkout.payt.com.br/bbde6bc094cd7ba8d4f91865337c41a0"
+            checkoutUrl="https://checkout.payt.com.br/d69ecb6cf2e50df341ccfc19894bddc8"
             dailyPrice="R$ 4,96"
           />
           
@@ -203,11 +203,11 @@ const PricingSection = ({
             units={2}
             originalPrice="R$438,00"
             installmentPrice="27,01"
-            cashPrice="R$269,00"
-            checkoutUrl="https://checkout.payt.com.br/646d445332ba2247897127ad51477843"
+            cashPrice="R$284,90"
+            checkoutUrl="https://checkout.payt.com.br/3e2c689f1929569fa5f99e3b93d0dc40"
             featured={true}
-            savings="R$169,00"
-            dailyPrice="R$ 4,48"
+            savings="R$153,10"
+            dailyPrice="R$ 4,74"
           />
           
           {/* 3 UNIDADES - R$ 359,00 */}
@@ -217,10 +217,10 @@ const PricingSection = ({
             units={3}
             originalPrice="R$657,00"
             installmentPrice="36,05"
-            cashPrice="R$359,00"
+            cashPrice="R$399,00"
             checkoutUrl="https://checkout.payt.com.br/09fe5887fc4fe16467e9707b5d7ef0a7"
-            savings="R$298,00"
-            dailyPrice="R$ 3,98"
+            savings="R$258,00"
+            dailyPrice="R$ 4,43"
           />
         </div>
 
